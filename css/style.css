@@ -21,3 +21,9 @@
   --border: #cbd5e1;
 }
 
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
