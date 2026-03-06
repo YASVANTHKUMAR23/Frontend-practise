@@ -116,3 +116,7 @@ body {
 }
 .theme-btn:hover { border-color: var(--accent); }
 
+.section {
+  padding: 4.5rem 0;
+}
+
