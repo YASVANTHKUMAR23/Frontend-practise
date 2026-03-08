@@ -8,3 +8,6 @@ const filterButtons = document.querySelectorAll(".filter-btn");
 const projectCards = document.querySelectorAll(".project-card");
 const contactForm = document.getElementById("contactForm");
 const formStatus = document.getElementById("formStatus");
+const scrollTopBtn = document.getElementById("scrollTopBtn");
+const yearSpan = document.getElementById("year");
+
