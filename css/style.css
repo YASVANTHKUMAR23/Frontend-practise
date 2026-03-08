@@ -147,3 +147,9 @@ body {
   margin-bottom: 1rem;
 }
 
+.hero h1 {
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
