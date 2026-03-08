@@ -124,3 +124,8 @@ body {
   background: var(--bg-alt);
 }
 
+.section-title {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin-bottom: 1.5rem;
+}
+
