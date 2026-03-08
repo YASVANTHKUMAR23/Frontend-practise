@@ -6,3 +6,5 @@ const navToggle = document.getElementById("navToggle");
 const navLinks = document.getElementById("navLinks");
 const filterButtons = document.querySelectorAll(".filter-btn");
 const projectCards = document.querySelectorAll(".project-card");
+const contactForm = document.getElementById("contactForm");
+const formStatus = document.getElementById("formStatus");
