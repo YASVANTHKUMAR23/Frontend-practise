@@ -129,3 +129,10 @@ body {
   margin-bottom: 1.5rem;
 }
 
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
