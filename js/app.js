@@ -27,3 +27,11 @@ function initTheme() {
   applyTheme(saved === "light" ? "light" : "dark");
 }
 
+if (themeToggle) {
+  themeToggle.addEventListener("click", () => {
+    const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    applyTheme(next);
+    localStorage.setItem("portfolio-theme", next);
+  });
+}
+
