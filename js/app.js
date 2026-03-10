@@ -22,3 +22,8 @@ function applyTheme(theme) {
   }
 }
 
+function initTheme() {
+  const saved = localStorage.getItem("portfolio-theme");
+  applyTheme(saved === "light" ? "light" : "dark");
+}
+
