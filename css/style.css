@@ -178,3 +178,9 @@ body {
 }
 .btn:hover { transform: translateY(-1px); }
 
+.btn-primary {
+  background: var(--accent);
+  color: #0b1120;
+}
+.btn-primary:hover { background: var(--accent-hover); }
+
