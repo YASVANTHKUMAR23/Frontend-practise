@@ -15,3 +15,10 @@ if (yearSpan) {
   yearSpan.textContent = String(new Date().getFullYear());
 }
 
+function applyTheme(theme) {
+  root.setAttribute("data-theme", theme);
+  if (themeToggle) {
+    themeToggle.textContent = theme === "dark" ? "Light Mode" : "Dark Mode";
+  }
+}
+
