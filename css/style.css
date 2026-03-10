@@ -153,3 +153,10 @@ body {
   margin-bottom: 1rem;
 }
 
+.lead {
+  color: var(--muted);
+  font-size: 1.1rem;
+  margin-bottom: 1.75rem;
+  max-width: 56ch;
+}
+
