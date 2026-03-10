@@ -160,3 +160,9 @@ body {
   max-width: 56ch;
 }
 
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
