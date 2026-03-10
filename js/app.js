@@ -11,3 +11,7 @@ const formStatus = document.getElementById("formStatus");
 const scrollTopBtn = document.getElementById("scrollTopBtn");
 const yearSpan = document.getElementById("year");
 
+if (yearSpan) {
+  yearSpan.textContent = String(new Date().getFullYear());
+}
+
