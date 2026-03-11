@@ -51,3 +51,10 @@ if (navLinks) {
   });
 }
 
+function filterProjects(category) {
+  projectCards.forEach((card) => {
+    const match = category === "all" || card.dataset.category === category;
+    card.classList.toggle("hidden", !match);
+  });
+}
+
