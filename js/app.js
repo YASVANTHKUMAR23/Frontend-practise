@@ -42,3 +42,12 @@ if (navToggle && navLinks) {
   });
 }
 
+if (navLinks) {
+  navLinks.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      if (navToggle) navToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+}
+
