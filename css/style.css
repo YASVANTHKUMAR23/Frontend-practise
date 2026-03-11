@@ -199,3 +199,17 @@ body {
 }
 .hero-card h2 { font-size: 1.15rem; margin-bottom: 1rem; }
 
+.stats-list {
+  list-style: none;
+  display: grid;
+  gap: 1rem;
+}
+.stats-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--border);
+}
+.stats-list strong { font-size: 1.35rem; color: var(--accent); }
+
