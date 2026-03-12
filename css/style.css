@@ -213,3 +213,9 @@ body {
 }
 .stats-list strong { font-size: 1.35rem; color: var(--accent); }
 
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
