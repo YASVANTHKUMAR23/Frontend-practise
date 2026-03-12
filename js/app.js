@@ -58,3 +58,11 @@ function filterProjects(category) {
   });
 }
 
+filterButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    filterButtons.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    filterProjects(btn.dataset.filter || "all");
+  });
+});
+
