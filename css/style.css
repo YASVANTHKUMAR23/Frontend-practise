@@ -219,3 +219,11 @@ body {
   gap: 2rem;
 }
 
+.about-highlights {
+  list-style: none;
+  display: grid;
+  gap: 0.85rem;
+  color: var(--muted);
+}
+.about-highlights strong { color: var(--text); }
+
