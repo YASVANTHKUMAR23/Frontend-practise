@@ -70,3 +70,9 @@ function isValidEmail(email) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 }
 
+function setFormStatus(message, isError = false) {
+  if (!formStatus) return;
+  formStatus.textContent = message;
+  formStatus.classList.toggle("error", isError);
+}
+
