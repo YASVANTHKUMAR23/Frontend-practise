@@ -76,3 +76,11 @@ function setFormStatus(message, isError = false) {
   formStatus.classList.toggle("error", isError);
 }
 
+function validateContactForm(data) {
+  if (!data.name || data.name.length < 2) return "Please enter your name.";
+  if (!isValidEmail(data.email)) return "Please enter a valid email address.";
+  if (!data.subject || data.subject.length < 3) return "Please add a short subject.";
+  if (!data.message || data.message.length < 10) return "Message must be at least 10 characters.";
+  return "";
+}
+
