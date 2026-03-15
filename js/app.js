@@ -90,3 +90,23 @@ function saveMessageDraft(entry) {
   localStorage.setItem("portfolio-messages", JSON.stringify(existing));
 }
 
+if (contactForm) {
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const formData = {
+      name: contactForm.name.value.trim(),
+      email: contactForm.email.value.trim(),
+      subject: contactForm.subject.value.trim(),
+      message: contactForm.message.value.trim(),
+    };
+    const error = validateContactForm(formData);
+    if (error) {
+      setFormStatus(error, true);
+      return;
+    }
+    saveMessageDraft(formData);
+    contactForm.reset();
+    setFormStatus("Thanks! Your message has been recorded.");
+  });
+}
+
