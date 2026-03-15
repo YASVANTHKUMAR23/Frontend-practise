@@ -84,3 +84,9 @@ function validateContactForm(data) {
   return "";
 }
 
+function saveMessageDraft(entry) {
+  const existing = JSON.parse(localStorage.getItem("portfolio-messages") || "[]");
+  existing.push({ ...entry, submittedAt: new Date().toISOString() });
+  localStorage.setItem("portfolio-messages", JSON.stringify(existing));
+}
+
