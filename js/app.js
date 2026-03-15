@@ -110,3 +110,8 @@ if (contactForm) {
   });
 }
 
+function updateScrollTopButton() {
+  if (!scrollTopBtn) return;
+  scrollTopBtn.classList.toggle("visible", window.scrollY > 320);
+}
+
