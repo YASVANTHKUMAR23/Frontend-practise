@@ -258,3 +258,13 @@ body {
   flex-wrap: wrap;
 }
 
+.filter-btn {
+  background: var(--surface);
+  color: var(--muted);
+  border: 1px solid var(--border);
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
