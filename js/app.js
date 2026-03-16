@@ -115,3 +115,9 @@ function updateScrollTopButton() {
   scrollTopBtn.classList.toggle("visible", window.scrollY > 320);
 }
 
+if (scrollTopBtn) {
+  scrollTopBtn.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+}
+
