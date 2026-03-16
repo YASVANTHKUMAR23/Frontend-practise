@@ -268,3 +268,9 @@ body {
   font-weight: 500;
 }
 
+.filter-btn.active, .filter-btn:hover {
+  background: var(--accent);
+  color: #0b1120;
+  border-color: var(--accent);
+}
+
