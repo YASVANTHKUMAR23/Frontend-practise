@@ -121,3 +121,6 @@ if (scrollTopBtn) {
   });
 }
 
+const sections = document.querySelectorAll("main section[id]");
+const navAnchors = document.querySelectorAll(".nav-links a[href^='#']");
+
