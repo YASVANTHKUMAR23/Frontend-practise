@@ -124,3 +124,14 @@ if (scrollTopBtn) {
 const sections = document.querySelectorAll("main section[id]");
 const navAnchors = document.querySelectorAll(".nav-links a[href^='#']");
 
+function updateActiveNavLink() {
+  let currentId = "";
+  sections.forEach((sec) => {
+    const top = sec.offsetTop - 120;
+    if (window.scrollY >= top) currentId = sec.id;
+  });
+  navAnchors.forEach((a) => {
+    a.classList.toggle("active", a.getAttribute("href") === `#${currentId}`);
+  });
+}
+
