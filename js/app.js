@@ -135,3 +135,15 @@ function updateActiveNavLink() {
   });
 }
 
+let scrollTicking = false;
+window.addEventListener("scroll", () => {
+  if (!scrollTicking) {
+    window.requestAnimationFrame(() => {
+      updateScrollTopButton();
+      updateActiveNavLink();
+      scrollTicking = false;
+    });
+    scrollTicking = true;
+  }
+});
+
