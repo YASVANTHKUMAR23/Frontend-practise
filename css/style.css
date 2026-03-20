@@ -292,3 +292,7 @@ body {
 }
 .project-card:hover { transform: translateY(-4px); border-color: var(--accent); }
 
+.project-card.hidden {
+  display: none;
+}
+
