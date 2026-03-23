@@ -154,3 +154,9 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
+document.addEventListener("keydown", (event) => {
+  if (event.altKey && event.key.toLowerCase() === "t" && themeToggle) {
+    themeToggle.click();
+  }
+});
+
