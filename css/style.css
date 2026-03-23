@@ -307,3 +307,6 @@ body {
   color: var(--accent);
 }
 
+.project-card p { color: var(--muted); font-size: 0.95rem; flex: 1; }
+.card-footer { font-size: 0.85rem; color: var(--accent); padding-top: 0.5rem; border-top: 1px solid var(--border); }
+
