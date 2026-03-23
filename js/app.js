@@ -147,3 +147,10 @@ window.addEventListener("scroll", () => {
   }
 });
 
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && navLinks && navLinks.classList.contains("open")) {
+    navLinks.classList.remove("open");
+    if (navToggle) navToggle.setAttribute("aria-expanded", "false");
+  }
+});
+
