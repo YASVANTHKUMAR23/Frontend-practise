@@ -339,3 +339,6 @@ body {
   gap: 1rem;
 }
 
+.form-group { display: grid; gap: 0.4rem; }
+.form-group label { font-size: 0.9rem; font-weight: 600; }
+
