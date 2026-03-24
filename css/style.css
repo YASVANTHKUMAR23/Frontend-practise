@@ -323,3 +323,10 @@ body {
 .timeline-item h3 { margin: 0.2rem 0 0.4rem; }
 .timeline-item p { color: var(--muted); }
 
+.contact-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
