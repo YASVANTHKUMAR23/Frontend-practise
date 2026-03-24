@@ -164,3 +164,9 @@ function getVisibleProjectCount() {
   return Array.from(projectCards).filter((c) => !c.classList.contains("hidden")).length;
 }
 
+filterButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    document.body.dataset.visibleProjects = String(getVisibleProjectCount());
+  });
+});
+
