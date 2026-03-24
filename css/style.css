@@ -353,3 +353,10 @@ body {
 }
 .form-group input:focus, .form-group textarea:focus { outline: 2px solid var(--accent); border-color: transparent; }
 
+.form-status {
+  min-height: 1.25rem;
+  font-size: 0.9rem;
+  color: var(--accent);
+}
+.form-status.error { color: #f87171; }
+
