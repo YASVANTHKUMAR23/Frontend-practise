@@ -160,3 +160,7 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
+function getVisibleProjectCount() {
+  return Array.from(projectCards).filter((c) => !c.classList.contains("hidden")).length;
+}
+
