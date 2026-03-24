@@ -170,3 +170,16 @@ filterButtons.forEach((btn) => {
   });
 });
 
+function initRevealObserver() {
+  if (!("IntersectionObserver" in window)) return;
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.dataset.visible = "true";
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll(".project-card, .skill-card").forEach((el) => observer.observe(el));
+}
+
