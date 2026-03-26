@@ -183,3 +183,11 @@ function initRevealObserver() {
   document.querySelectorAll(".project-card, .skill-card").forEach((el) => observer.observe(el));
 }
 
+if (contactForm) {
+  contactForm.addEventListener("input", () => {
+    if (formStatus && formStatus.classList.contains("error")) {
+      setFormStatus("");
+    }
+  });
+}
+
