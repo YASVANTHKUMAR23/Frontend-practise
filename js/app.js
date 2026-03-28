@@ -204,3 +204,11 @@ function initSavedFilter() {
   if (targetBtn) targetBtn.click();
 }
 
+const skipLink = document.querySelector(".skip-link");
+if (skipLink) {
+  skipLink.addEventListener("click", () => {
+    const main = document.getElementById("main-content");
+    if (main) { main.setAttribute("tabindex", "-1"); main.focus(); }
+  });
+}
+
