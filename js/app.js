@@ -191,3 +191,9 @@ if (contactForm) {
   });
 }
 
+filterButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    sessionStorage.setItem("portfolio-filter", btn.dataset.filter || "all");
+  });
+});
+
