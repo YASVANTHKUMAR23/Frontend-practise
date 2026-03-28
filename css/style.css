@@ -396,3 +396,7 @@ body {
   color: #fecaca;
 }
 
+@media (max-width: 820px) {
+  .hero-grid, .about-grid, .contact-wrap { grid-template-columns: 1fr; }
+}
+
