@@ -197,3 +197,10 @@ filterButtons.forEach((btn) => {
   });
 });
 
+function initSavedFilter() {
+  const savedFilter = sessionStorage.getItem("portfolio-filter");
+  if (!savedFilter) return;
+  const targetBtn = Array.from(filterButtons).find((b) => b.dataset.filter === savedFilter);
+  if (targetBtn) targetBtn.click();
+}
+
