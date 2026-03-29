@@ -220,3 +220,8 @@ if (window.matchMedia) {
   });
 }
 
+window.PORTFOLIO_META = {
+  version: "1.0.0",
+  stack: ["HTML5", "CSS3", "JavaScript"],
+};
+
