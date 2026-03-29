@@ -212,3 +212,11 @@ if (skipLink) {
   });
 }
 
+if (window.matchMedia) {
+  window.matchMedia("(prefers-color-scheme: light)").addEventListener("change", (e) => {
+    if (!localStorage.getItem("portfolio-theme")) {
+      applyTheme(e.matches ? "light" : "dark");
+    }
+  });
+}
+
