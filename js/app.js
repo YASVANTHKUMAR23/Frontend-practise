@@ -225,3 +225,5 @@ window.PORTFOLIO_META = {
   stack: ["HTML5", "CSS3", "JavaScript"],
 };
 
+initTheme();
+initSavedFilter();
