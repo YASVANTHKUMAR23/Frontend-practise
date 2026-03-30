@@ -227,3 +227,6 @@ window.PORTFOLIO_META = {
 
 initTheme();
 initSavedFilter();
+updateScrollTopButton();
+updateActiveNavLink();
+initRevealObserver();
