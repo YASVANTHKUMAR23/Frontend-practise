@@ -230,3 +230,4 @@ initSavedFilter();
 updateScrollTopButton();
 updateActiveNavLink();
 initRevealObserver();
+document.body.dataset.appReady = "true";
